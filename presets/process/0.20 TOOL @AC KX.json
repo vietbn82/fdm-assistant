@@ -1,6 +1,5 @@
 {
     "brim_type": "outer_and_inner",
-    "enable_support": "1",
     "from": "User",
     "independent_support_layer_height": "0",
     "inherits": "0.20mm Standard @Anycubic Kobra X 0.4 nozzle",
@@ -13,10 +12,9 @@
     "overhang_2_4_speed": "30",
     "prime_tower_width": "20",
     "print_settings_id": "0.20 TOOL @AC KX",
-    "print_timestamp": "2026-12-11 12:37:27",
+    "print_timestamp": "2026-12-21 14:28:05",
     "seam_gap": "8%",
     "seam_position": "aligned_back",
-    "skirt_loops": "1",
     "slowdown_for_curled_perimeters": "1",
     "sparse_infill_density": "5%",
     "sparse_infill_pattern": "crosshatch",
